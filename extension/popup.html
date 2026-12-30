@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --paper: #F8FAFC; --ink: #0F172A; --soft: #56657A; --line: #DCE3EC; --blue: #2B5CAA; color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 300px; padding: 16px; background: var(--paper); color: var(--ink); font: 15px/1.6 "Segoe UI", Tahoma, sans-serif; }
+  header { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+  header img { width: 22px; height: 22px; }
+  .site { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .site b { display: block; overflow-wrap: anywhere; }
+  .site small, footer { color: var(--soft); font-size: 13px; }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+  button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  [role=switch] { flex: none; width: 46px; height: 26px; border-radius: 13px; background: #9AA7B8; position: relative; }
+  [role=switch]::after { content: ""; position: absolute; top: 3px; inset-inline-start: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; }
+  [role=switch][aria-checked=true] { background: var(--blue); }
+  [role=switch][aria-checked=true]::after { inset-inline-start: 23px; }
+  h2 { margin-top: 16px; font-size: 14px; }
+  ul { padding: 0; list-style: none; max-height: 150px; overflow: auto; }
+  li { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  li button, a { color: var(--blue); font-size: 13px; }
+  .update { margin-top: 12px; padding: 8px 12px; border-radius: 10px; background: #FFF1E6; }
+  label { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 13px; }
+  input { accent-color: var(--blue); }
+  footer { margin-top: 10px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header><img src="icons/48.png" alt=""><span data-say="name"></span></header>
+<p id="update" class="update" hidden><span data-say="update"></span> <a href="https://github.com/rexarsystems/rexar-shield/releases/latest" target="_blank" rel="noopener" data-say="get_it"></a></p>
+<div class="site"><div><b><bdi id="site"></bdi></b><small id="state"></small></div><button id="switch" role="switch" aria-labelledby="site state"></button></div>
+<section id="chosen"><h2 data-say="chosen"></h2><ul id="open"></ul></section>
+<label><input type="checkbox" id="updates"><span data-say="updates"></span></label>
+<footer><a href="https://sadulang.com" target="_blank" rel="noopener" data-say="written"></a><br><span data-say="source"></span></footer>
+<script src="popup.js"></script>
+</body>
+</html>

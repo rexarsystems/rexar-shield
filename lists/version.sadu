@@ -1,0 +1,10 @@
+@sadu 0.2
+
+# Which EasyList the lists were made from, so that the extension knows a newer one.
+
+pipeline version:
+  read "easylist.txt" as lines
+  filter starts_with(line, "! Version: ")
+  set version = text_after(line, "! Version: ")
+  group by version limit 1
+  write "../extension/lists/version.jsonl"

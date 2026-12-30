@@ -1,0 +1,26 @@
+@sadu 0.2
+
+# What must stay open or some site breaks, out of EasyList. In a line such as
+#   @@||ads.example^$script,domain=news.example|shop.example
+# the address stays open, and only for the sites named, if it names any.
+
+# The text before the mark, or all of it when the mark is not there.
+function up_to(whole text?, mark text):
+  if whole contains mark:
+    return text_before(whole, mark)
+  return whole
+
+pipeline allowed:
+  read "easylist.txt" as lines
+  filter starts_with(line, "@@")
+  filter not (line contains "\\")
+  # These are about the boxes of a page and its pop-up windows.
+  filter not (line contains "generichide" or line contains "elemhide" or line contains "popup")
+
+  set address = up_to(text_after(line, "@@"), "$")
+  set only_for = up_to(text_after(line, "domain="), ",")
+  set own_site = line contains "~third-party"
+  # A list of sites to leave out is not a list of sites.
+  filter not (only_for contains "~")
+
+  write "../extension/lists/allowed.jsonl"

@@ -1,0 +1,23 @@
+@sadu 0.2
+
+# The sites that only serve ads, out of EasyList. A line such as
+#   ||ads.example^$third-party
+# blocks a whole site, and what follows ^ says when.
+
+function one(yes bool):
+  if yes:
+    return 1
+  return 0
+
+pipeline sites:
+  read "easylist.txt" as lines
+  filter starts_with(line, "||")
+  set site = lower(text_before(text_after(line, "||"), "^"))
+  set when = text_after(line, "^")
+
+  # Always, or only when another site asks for it.
+  filter when == "" or when == "$third-party"
+  filter site contains "." and not (site contains "/" or site contains "*")
+
+  group by site limit 200_000: always = sum(one(when == ""))
+  write "../extension/lists/sites.jsonl"

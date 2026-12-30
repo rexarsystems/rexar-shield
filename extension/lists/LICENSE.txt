@@ -1,0 +1,11 @@
+The files in this folder are made from EasyList (https://easylist.to),
+by The EasyList authors, and changed in form: chosen, cleaned and grouped
+by the programs in the lists folder of Rexar Shield.
+
+They stay under EasyList's own licence, at your choice:
+- GNU General Public License, version 3 or later
+  https://www.gnu.org/licenses/gpl-3.0.html
+- Creative Commons Attribution-ShareAlike 3.0 Unported, or later
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+EasyList's licence page: https://easylist.to/pages/licence.html

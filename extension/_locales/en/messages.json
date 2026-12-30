@@ -1,0 +1,14 @@
+{
+  "name": { "message": "Rexar Shield" },
+  "about": { "message": "Blocks ads on YouTube and other sites. Its rules are written in SaduLang. It sends nothing about your browsing." },
+  "ads_blocked": { "message": "Ads are blocked here" },
+  "ads_shown": { "message": "Ads are allowed here" },
+  "no_site": { "message": "Open a site to choose for it" },
+  "chosen": { "message": "Sites where you allow ads" },
+  "block_again": { "message": "Block again" },
+  "update": { "message": "There is a new version." },
+  "get_it": { "message": "Get it" },
+  "updates": { "message": "Look for updates once a day" },
+  "source": { "message": "The site list comes from EasyList." },
+  "written": { "message": "Its rules are written in SaduLang" }
+}

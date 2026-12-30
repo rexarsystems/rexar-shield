@@ -1,0 +1,21 @@
+@sadu 0.2
+
+# What to remove from YouTube. This program writes extension/rules.js.
+
+# The parts of a video's answer that carry its ads.
+print "const PARTS = ["
+print "  \"adPlacements\","
+print "  \"adSlots\","
+print "  \"playerAds\","
+print "  \"adBreakHeartbeatParams\","
+print "];"
+
+# The boxes on the pages that hold an ad.
+print "const BOXES = ["
+print "  \"ytd-ad-slot-renderer\","
+print "  \"ytd-in-feed-ad-layout-renderer\","
+print "  \"ytd-companion-slot-renderer\","
+print "  \"ytd-rich-item-renderer:has(ytd-ad-slot-renderer)\","
+print "  \"#masthead-ad\","
+print "  \"#player-ads\","
+print "];"

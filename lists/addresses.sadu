@@ -1,0 +1,31 @@
+@sadu 0.2
+
+# The addresses of ads inside other sites, out of EasyList. In a line such as
+#   /banner-ads/*$image,third-party
+# the address comes before $, and what it applies to comes after it.
+
+# The text before the mark, or all of it when the mark is not there.
+function up_to(whole text, mark text):
+  if whole contains mark:
+    return text_before(whole, mark)
+  return whole
+
+# What the browser can tell apart without reading any page.
+function known(when text?):
+  return missing(when) or when == "third-party" or when == "script" or when == "script,third-party" or when == "image" or when == "image,third-party" or when == "stylesheet" or when == "xmlhttprequest"
+
+pipeline addresses:
+  read "easylist.txt" as lines
+  # Not notes, not exceptions, and not the boxes of a page.
+  filter not (line == "" or starts_with(line, "!") or starts_with(line, "[") or starts_with(line, "@@"))
+  filter not (line contains "##" or line contains "#@#" or line contains "#?#" or line contains "#$#")
+  # Not the whole sites, which are in sites.sadu, and not patterns in another language.
+  set rest = text_after(line, "^")
+  filter not (starts_with(line, "||") and (rest == "" or rest == "$third-party") and not (line contains "/" or line contains "*"))
+  filter not (line contains "\\")
+
+  set address = up_to(line, "$")
+  set when = text_after(line, "$")
+  filter known(when)
+  group by address, when limit 25_000: lines = count()
+  write "../extension/lists/addresses.jsonl"
