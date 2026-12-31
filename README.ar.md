@@ -60,7 +60,15 @@ pipeline sites:
 
 لا تقبل المتصفحات داخل الإضافة إلا JavaScript، فكُتب به تسليم القواعد للمتصفح: [background.js](extension/background.js)، و[page.js](extension/page.js) ليوتيوب، و[popup.js](extension/popup.js) للنافذة.
 
-لكتابة القواعد من جديد من أحدث قائمة، نزّل سدو 0.2 من [sadulang.com](https://sadulang.com) وشغّل `sh make.sh`. لا تحتاج إلى سدو لاستعمال الإضافة.
+لكتابة القواعد من جديد من أحدث قائمة، ثبّت [Sadu Code](https://sadulang.com/download)، ففيه اللغة، ثم شغّل هذا في Git Bash. لا تحتاج إلى سدو لاستعمال الإضافة.
+
+</div>
+
+```
+SADU="$LOCALAPPDATA/Programs/Sadu Code/sadu.exe" sh make.sh
+```
+
+<div dir="rtl">
 
 ## ماذا ترى الإضافة؟
 

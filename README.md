@@ -46,7 +46,7 @@ pipeline sites:
 
 ```
 $ sadu run lists/sites.sadu
-done: 87,524 records (2.2 MiB) in 0.02 s
+done: 87,524 records (2.2 MiB) in 0.03 s
   output: 54,848 rows
 ```
 
@@ -60,7 +60,11 @@ done: 87,524 records (2.2 MiB) in 0.02 s
 
 Browsers accept only JavaScript inside an extension, so handing the rules over is written in it: [background.js](extension/background.js), [page.js](extension/page.js) for YouTube, and [popup.js](extension/popup.js) for the window.
 
-To write the rules again from the newest EasyList, get Sadu 0.2 from [sadulang.com](https://sadulang.com) and run `sh make.sh`. You do not need Sadu to use the extension.
+To write the rules again from the newest EasyList, install [Sadu Code](https://sadulang.com/en/download), which has the language in it, then run this in Git Bash. You do not need Sadu to use the extension.
+
+```
+SADU="$LOCALAPPDATA/Programs/Sadu Code/sadu.exe" sh make.sh
+```
 
 ## What it can see
 

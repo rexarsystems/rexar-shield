@@ -1,5 +1,5 @@
 #!/bin/sh
-# Takes the newest EasyList and writes the rules again. Needs sadu 0.2, from sadulang.com.
+# Takes the newest EasyList and writes the rules again. Needs sadu 0.2, which comes with Sadu Code (sadulang.com).
 # On Windows run it from Git Bash.
 set -e
 cd "$(dirname "$0")"
