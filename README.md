@@ -1,7 +1,7 @@
 <p align="center"><img src="logo.svg" width="110" alt=""></p>
 <h1 align="center">Rexar Shield</h1>
 <p align="center">An ad blocker for Chrome and Edge, by Rexar Systems.<br>Its rules are written in <a href="https://sadulang.com">SaduLang</a>.</p>
-<p align="center"><a href="README.ar.md">العربية</a></p>
+<p align="center"><a href="https://shield.rexar.net/en">shield.rexar.net</a> · <a href="README.ar.md">العربية</a></p>
 
 - Blocks ads on YouTube and other sites.
 - One switch allows ads again on a site you choose.

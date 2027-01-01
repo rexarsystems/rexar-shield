@@ -3,7 +3,7 @@
 <p align="center"><img src="logo.svg" width="110" alt=""></p>
 <h1 align="center">درع ريكسار</h1>
 <p align="center">مانع إعلانات لمتصفحي كروم وإيدج، من Rexar Systems.<br>قواعده مكتوبة <a href="https://sadulang.com">بلغة سدو البرمجية</a>.</p>
-<p align="center"><a href="README.md">English</a></p>
+<p align="center"><a href="https://shield.rexar.net">shield.rexar.net</a> · <a href="README.md">English</a></p>
 
 - يمنع الإعلانات في يوتيوب والمواقع الأخرى.
 - زر واحد يسمح بالإعلانات في الموقع الذي تختاره.
