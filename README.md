@@ -80,6 +80,7 @@ Once a day it asks this repository whether there is something newer. GitHub sees
 ## What it does not do
 
 - **YouTube starts a video about 5 seconds late**, because its server waits when an ad was not shown. We leave this as it is.
+- **YouTube may show a message saying that ad blockers are not allowed.** Close it with ✕ and keep watching. That worked when we saw it. If it keeps coming back or the video stops, allow YouTube in the shield's window, and tell us in the issues which browser you use.
 - The place of an ad may stay empty. Hiding it would need permission to read every page you open.
 - It does not work in YouTube's own app, on phones or televisions.
 - YouTube changes often. When an ad comes back, tell us in the issues.
